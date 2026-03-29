@@ -12,8 +12,18 @@ export default {
         "2xl": "1400px",
       },
     },
+    fontFamily: {
+      display: ['Cormorant Garamond', 'Georgia', 'serif'],
+      body: ['Inter', 'system-ui', 'sans-serif'],
+    },
     extend: {
       colors: {
+        gold: {
+          DEFAULT: "hsl(43 72% 55%)",
+          light: "hsl(38 60% 70%)",
+          dark: "hsl(43 72% 40%)",
+          muted: "hsl(43 30% 55% / 0.15)",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
