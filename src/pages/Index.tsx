@@ -1,6 +1,7 @@
 import HeroSection from "@/components/HeroSection";
 import TrustSection from "@/components/TrustSection";
-import ProductSection from "@/components/ProductSection";
+import ServicesSection from "@/components/ServicesSection";
+import ProductsSection from "@/components/ProductsSection";
 import BenefitsSection from "@/components/BenefitsSection";
 import CTASection from "@/components/CTASection";
 import Footer from "@/components/Footer";
@@ -10,7 +11,8 @@ const Index = () => {
     <main className="min-h-screen bg-background">
       <HeroSection />
       <TrustSection />
-      <ProductSection />
+      <ServicesSection />
+      <ProductsSection />
       <BenefitsSection />
       <CTASection />
       <Footer />
